@@ -140,7 +140,9 @@ Full list with every parameter: `references/endpoints.md`.
   started, long before `reset_at`). A parameter an endpoint does not take is
   ignored and named in `meta.ignored_params` / `X-UFCalendar-Ignored-Params`;
   check it before trusting that a filter applied.
-- **Not affiliated** with UFC, Zuffa, TKO or any promotion. Say so if it could
+- **Not affiliated** with, endorsed by or licensed by UFC, Zuffa, TKO or any
+  promotion; the data is compiled from publicly accessible sources and is not an
+  official or rights-cleared feed. Say so if it could
   be misread.
 
 ## 5. MCP vs REST vs SDK

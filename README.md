@@ -6,7 +6,7 @@ There is nothing to install or run: it is a stateless Streamable-HTTP endpoint (
 
 ## Connect
 
-Get a key: free plan (1,000 requests a month, no card) at https://www.ufcalendar.com/account/api, or sign in with a UFCalendar account from a client that speaks OAuth (Claude.ai, ChatGPT).
+Get a key: free plan (100 requests a month, no card) at https://www.ufcalendar.com/account/api, or sign in with a UFCalendar account from a client that speaks OAuth (Claude.ai, ChatGPT).
 
 **One-line installs (plugin + skill + server)**
 ```bash
@@ -106,4 +106,4 @@ Rules the server keeps: betting odds are one anonymised UFCalendar consensus lin
 - Python SDK `ufcalendar` — https://github.com/UFCalendar/ufcalendar-python
 - OpenAPI: https://api.ufcalendar.com/openapi.json · llms.txt: https://api.ufcalendar.com/llms.txt
 
-UFCalendar is not affiliated with UFC/Zuffa/TKO or any promotion. Plans and pricing: https://www.ufcalendar.com/developers
+UFCalendar is an independent data aggregator, not affiliated with, endorsed by or licensed by UFC/Zuffa/TKO or any promotion. Data is compiled from publicly accessible sources and is not an official or rights-cleared feed. Plans and pricing: https://www.ufcalendar.com/developers

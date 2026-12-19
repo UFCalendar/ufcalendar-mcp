@@ -1,5 +1,7 @@
 # UFCalendar MCP server — UFC & MMA fight data for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ufcalendar-ufcalendar-mcp-89a7b279/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ufcalendar-ufcalendar-mcp-89a7b279)
+
 `https://api.ufcalendar.com/mcp` is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server over the UFCalendar Fight API: every UFC, PFL, OKTAGON, BKFC, RIZIN and KSW event since UFC 1 (1993), full fight cards, results within minutes of the official verdict, per-fight and per-round statistics, complete fighter careers, official judges' scorecards, UFC rankings history since 2013, the UFCalendar Power Index and model win probabilities, per-country broadcast rights, a change feed and the matchmaker.
 
 There is nothing to install or run: it is a stateless Streamable-HTTP endpoint (POST JSON-RPC). Registry entry: [`com.ufcalendar/fight-api`](https://registry.modelcontextprotocol.io) · Docs: [api.ufcalendar.com/docs](https://api.ufcalendar.com/docs) · Pages: [UFC MCP server](https://www.ufcalendar.com/developers/ufc-mcp-server) · [MMA MCP server](https://www.ufcalendar.com/developers/mma-mcp-server)
